@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+<h2>Monthly Budget Table</h2>
+<table border= "1">
+    <tr>
+        <th>Category</th>
+        <th>Amount</th>
+    </tr>
+    
+    <tr>
+        <td>Income</td>
+        <td><input type="number" id="income"/></td>
+    </tr>
+    
+    <tr>
+        <td>Rent</td>
+        <td><input type="number" id="rent"/></td>
+    </tr>
+    
+    <tr>
+        <td>Food</td>
+        <td><input type="number" id="food"/></td>
+    </tr>
+    
+    <tr>
+        <td>Transport</td>
+        <td><input type="number" id="transport"/></td>
+    </tr>
+    
+    <tr>
+        <td>Other</td>
+        <td><input type="number" id="other"/></td>
+    </tr>
+    
+    <tr>
+        <td><b>Total Expenses</b></td>
+        <td id ="totalExpenses">0</td>
+    </tr>
+    
+    <tr>
+        <td><b>Saving</b></td>
+        <td id ="savings">0</td>
+    </tr>
+</table>
+    
+    <button onclick="calculate()">Calculate</button>
+    <button onclick="clearForm()">Clear</button>
+
+
+    
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>

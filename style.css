@@ -1,0 +1,70 @@
+body {
+    font-family: cursive;
+    background-color: lightgray;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #0000ff;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 60%;
+    background-color: rgba(255, 0, 0, 0.5);
+    box-shadow: 0px 4px 10px black;
+    border-radius: 10px;
+}
+
+th {
+  background-color: cornflowerblue;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+input {
+  width: 90%;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+  margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: cursive;
+}
+
+button:hover{
+    transform: scale(1.05);
+    transition-duration: 0.3s;
+    background-color: purple;
+}
+
+#totalExpenses{
+    font-weight: bold;
+    color: white;
+}
+
+#savings{
+    font-weight: bold;
+    color: white;
+}
+
+
+
+
+
